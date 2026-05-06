@@ -1,0 +1,25 @@
+# 依赖目录
+node_modules/
+
+# 上传的视频文件
+uploads/
+
+# 日志文件
+logs/
+
+# 环境变量文件
+.env
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.log
