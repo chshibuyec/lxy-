@@ -1,0 +1,87 @@
+{
+  "users": [
+    {
+      "id": "5807f340-79bd-4a63-9e41-f97d281d1be2",
+      "username": "xly是不叶",
+      "password": "$2a$10$YdX00bvHHFZW2wBYo/0Rvev4E40JVqIJAs5O4VvMQyKR8RU18PvbG",
+      "role": "member",
+      "created_at": "2026-05-05T11:15:58.171Z"
+    },
+    {
+      "id": "0cfbee9b-44c5-4e47-a035-89801a8b6c94",
+      "username": "lxy是不叶",
+      "password": "$2a$10$h1Hw5Pzo141hpSeQECZyLuRjc48oiRWQq6tgjyinGnUk2LpXFUfLq",
+      "role": "admin",
+      "created_at": "2026-05-06T09:31:19.368Z"
+    },
+    {
+      "id": "b4d456a6-e9f1-4cfc-971c-8a9e3be682c7",
+      "username": "lxy是不叶（测试）",
+      "password": "$2a$10$9pRdi8i5ADVsUcgjqx48.ueHhw8/j7OL48MJ6/2AqBIKZuKv2rVYW",
+      "role": "member",
+      "created_at": "2026-05-06T09:44:04.531Z"
+    }
+  ],
+  "checkins": [
+    {
+      "id": "f8eab59d-4189-48bf-830a-ecac265ecf0d",
+      "user_id": "01d67347-97de-4b60-89aa-098219daea94",
+      "checkin_time": "2026-05-06T09:28:55.028Z",
+      "status": "checked_in"
+    },
+    {
+      "id": "ce1ecc77-b3f1-4d5a-a2c1-e81d2cc9fdcc",
+      "user_id": "0cfbee9b-44c5-4e47-a035-89801a8b6c94",
+      "checkin_time": "2026-05-06T09:31:32.855Z",
+      "status": "checked_in"
+    },
+    {
+      "id": "e6f60d35-31f7-4335-9e8d-22bc957f4094",
+      "user_id": "b4d456a6-e9f1-4cfc-971c-8a9e3be682c7",
+      "checkin_time": "2026-05-06T09:44:44.740Z",
+      "status": "checked_in"
+    }
+  ],
+  "videos": [],
+  "announcements": [
+    {
+      "id": "announcement-1",
+      "content": "📢 公告：\n1. 服务器刷新较慢，可点击一些按钮或刷新网页。\n2. 打开视频上传没有提示编辑信息点击上传即可。\n3. 有bug加QQ号：2146406790。",
+      "created_at": "2026-05-06T10:00:00.000Z"
+    }
+  ],
+  "game_urls": [
+    {
+      "id": "41fa03cc-c8b7-4584-b6d6-abe98cc7f0aa",
+      "game_name": "冰与火之舞",
+      "url": "https://www.downkuai.com/soft/155506.html",
+      "platform": "PC",
+      "description": "",
+      "added_by": "0cfbee9b-44c5-4e47-a035-89801a8b6c94",
+      "added_time": "2026-05-06T09:55:13.553Z"
+    },
+    {
+      "id": "947acd09-2bbf-4219-8f7d-3a2d801c872b",
+      "game_name": "冰与火之舞下载软件",
+      "url": "http://app.ruansky.com/",
+      "platform": "Android",
+      "description": "下载后再up资源内，搜索冰与火之舞",
+      "added_by": "0cfbee9b-44c5-4e47-a035-89801a8b6c94",
+      "added_time": "2026-05-06T09:57:19.971Z"
+    }
+  ],
+  "chat_messages": [
+    {
+      "id": "ee89136a-4030-427d-afa6-730a71fc1605",
+      "user_id": "0cfbee9b-44c5-4e47-a035-89801a8b6c94",
+      "content": "gei",
+      "created_at": "2026-05-06T10:19:31.241Z"
+    },
+    {
+      "id": "7b44836f-1a0a-462a-bbfa-63cc45288029",
+      "user_id": "0cfbee9b-44c5-4e47-a035-89801a8b6c94",
+      "content": "gei此为测试",
+      "created_at": "2026-05-06T10:19:48.190Z"
+    }
+  ]
+}
